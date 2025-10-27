@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="slogan">
+      <h1>Your Voice.</h1>
+      <h1>Her Safety.</h1>
+      "Share your experiences, report unsafe areas, support each other - no one
+      should fel alone in their safety journey"
+    </div>
+    <div id="LogIn">
+      <h2>Login</h2>
+      <form onsubmit="validateForm(event)">
+        <label for="username">Username:</label>
+        <br />
+        <input type="text" id="username" name="username" required />
+        <br /><br />
+        <label for="password">Password:</label>
+        <br />
+        <input type="password" id="password" name="password" required />
+        <br /><br />
+        <button type="submit">Login</button>
+      </form>
+      <form onsubmit="SignInForm(event)">
+        <button type="submit">SignUp</button>
+      </form>
+      <div id="contact-icon">
+        <div>
+          <a href="https://www.facebook.com/carlandrey.dam"
+            ><i class="bx bxl-facebook-circle"></i
+          ></a>
+        </div>
+        <div>
+          <a href="https://www.youtube.com/@DavidLaid"
+            ><i class="bx bxl-twitter"></i
+          ></a>
+        </div>
+        <div>
+          <a href="https://www.instagram.com/davidlaid/?hl=en"
+            ><i class="bx bxl-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
